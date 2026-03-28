@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "canbus-mcp": {
+      "command": "canbus-mcp",
+      "env": {}
+    }
+  }
+}
