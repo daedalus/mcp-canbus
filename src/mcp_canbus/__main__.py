@@ -1,4 +1,4 @@
-from canbus_mcp import mcp
+from mcp_canbus import mcp
 
 
 def main() -> int:

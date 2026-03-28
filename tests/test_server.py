@@ -2,7 +2,7 @@ from unittest.mock import MagicMock
 
 import pytest
 
-from canbus_mcp._server import (
+from mcp_canbus._server import (
     _frame_to_dict,
     configure_interface,
     get_bus_statistics,

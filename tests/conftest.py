@@ -10,7 +10,7 @@ class CanError(Exception):
 @pytest.fixture
 def mock_can():
     """Mock the can module."""
-    with patch("canbus_mcp._server.can") as mock:
+    with patch("mcp_canbus._server.can") as mock:
         mock.CanError = CanError
         yield mock
 

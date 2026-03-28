@@ -3,7 +3,7 @@ from typing import Any
 import can
 import fastmcp
 
-mcp = fastmcp.FastMCP("canbus-mcp")
+mcp = fastmcp.FastMCP("mcp-canbus")
 
 
 def _validate_interface(interface: str) -> None:

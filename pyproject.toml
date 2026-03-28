@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "canbus-mcp"
+name = "mcp-canbus"
 version = "0.1.0"
 description = "MCP server exposing CAN bus connectivity for reading and writing CAN frames"
 readme = "README.md"
@@ -31,21 +31,21 @@ lint = [
     "ruff",
     "mypy",
 ]
-all = ["canbus-mcp[dev,test,lint]"]
+all = ["mcp-canbus[dev,test,lint]"]
 
 [project.scripts]
-canbus-mcp = "canbus_mcp.__main__:main"
+mcp-canbus = "mcp_canbus.__main__:main"
 
 [project.urls]
-Homepage = "https://github.com/dclavijo/canbus-mcp"
-Repository = "https://github.com/dclavijo/canbus-mcp"
-Issues = "https://github.com/dclavijo/canbus-mcp/issues"
+Homepage = "https://github.com/dclavijo/mcp-canbus"
+Repository = "https://github.com/dclavijo/mcp-canbus"
+Issues = "https://github.com/dclavijo/mcp-canbus/issues"
 
 [tool.hatch.build.targets.wheel]
-packages = ["src/canbus_mcp"]
+packages = ["src/mcp_canbus"]
 
 [tool.hatch.build.targets.sdist]
-include = ["src/canbus_mcp"]
+include = ["src/mcp_canbus"]
 
 [tool.ruff]
 line-length = 88

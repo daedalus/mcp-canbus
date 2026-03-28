@@ -1,4 +1,4 @@
-# SPEC.md — canbus-mcp
+# SPEC.md — mcp-canbus
 
 ## Purpose
 

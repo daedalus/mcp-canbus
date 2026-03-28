@@ -1,21 +1,21 @@
-# canbus-mcp
+# mcp-canbus
 
 > MCP server exposing CAN bus connectivity for reading and writing CAN frames.
 
-[![PyPI](https://img.shields.io/pypi/v/canbus-mcp.svg)](https://pypi.org/project/canbus-mcp/)
-[![Python](https://img.shields.io/pypi/pyversions/canbus-mcp.svg)](https://pypi.org/project/canbus-mcp/)
+[![PyPI](https://img.shields.io/pypi/v/mcp-canbus.svg)](https://pypi.org/project/mcp-canbus/)
+[![Python](https://img.shields.io/pypi/pyversions/mcp-canbus.svg)](https://pypi.org/project/mcp-canbus/)
 [![Ruff](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json)](https://github.com/astral-sh/ruff)
 
 ## Install
 
 ```bash
-pip install canbus-mcp
+pip install mcp-canbus
 ```
 
 ## Usage
 
 ```python
-from canbus_mcp import mcp
+from mcp_canbus import mcp
 
 mcp.run()
 ```
@@ -43,7 +43,7 @@ Gets bus statistics for an interface.
 ## CLI
 
 ```bash
-canbus-mcp --help
+mcp-canbus --help
 ```
 
 ## API
@@ -62,8 +62,8 @@ The server exposes the following tools via the MCP protocol:
 ## Development
 
 ```bash
-git clone https://github.com/dclavijo/canbus-mcp.git
-cd canbus-mcp
+git clone https://github.com/dclavijo/mcp-canbus.git
+cd mcp-canbus
 pip install -e ".[test]"
 
 # run tests
@@ -79,4 +79,4 @@ ruff check src/ tests/
 mypy src/
 ```
 
-mcp-name: io.github.dclavijo/canbus-mcp
+mcp-name: io.github.dclavijo/mcp-canbus

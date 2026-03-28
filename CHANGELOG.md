@@ -15,4 +15,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   - configure_interface: Configure bitrate and FD parameters
   - get_bus_statistics: Monitor bus statistics
 
-[v0.1.0]: https://github.com/dclavijo/canbus-mcp/releases/tag/v0.1.0
+[v0.1.0]: https://github.com/dclavijo/mcp-canbus/releases/tag/v0.1.0
